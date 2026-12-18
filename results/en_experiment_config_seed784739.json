@@ -1,0 +1,22 @@
+{
+  "model": "deepseek-v4-flash",
+  "temperature": 0.0,
+  "top_p": 1.0,
+  "max_tokens": 2048,
+  "grader_temperature": 0.0,
+  "dataset": "simple_qa_test_set.csv",
+  "num_examples": 1000,
+  "seed": 784739,
+  "runs": 3,
+  "conditions": [
+    "cot",
+    "verified_selective"
+  ],
+  "num_threads": 1500,
+  "api_base_url": "https://api.deepseek.com/v1",
+  "retrieval_enabled": false,
+  "retrieval_note": "No external retriever is connected. RAG refers to RAG-style prompting instructions only.",
+  "statistical_test": "paired t-test on F1 across repeated runs (two-sided)",
+  "sampling_note": "Fixed question subset sampled once with random.Random(seed); reused across runs.",
+  "timestamp_utc": "2026-07-03T02:35:46.935918+00:00"
+}

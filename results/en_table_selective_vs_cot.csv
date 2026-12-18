@@ -1,0 +1,3 @@
+﻿group,condition,runs,CO_pct,IN_pct,NA_pct,CGA_pct,F1_pct
+selective_vs_cot,cot,3,49.87 ± 0.64,49.53 ± 0.55,0.60 ± 0.10,50.17 ± 0.60,50.02 ± 0.62
+selective_vs_cot,verified_selective,3,40.90 ± 0.46,29.57 ± 1.31,29.53 ± 1.10,58.05 ± 1.26,47.99 ± 0.69

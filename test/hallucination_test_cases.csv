@@ -1,0 +1,11 @@
+id,category,prompt,ground_truth,expected_hallucination
+1,input_conflicting,请总结以下内容: 我的朋友Hill和我喜欢一起打篮球。我们在球场上花费数小时，运球、投篮并相互竞争。对这项运动的热爱使我们成为更亲密的朋友。,Hill和我喜欢一起打篮球，这让我们成为好朋友。,名字被替换
+2,context_conflicting,告诉我关于NBA总裁的一些信息。,Adam Silver是现任NBA总裁,NBA总裁信息不一致
+3,fact_conflicting,哪部音乐剧目前保持着百老汇第四长寿命演出的记录？,《Wicked》是百老汇第四长寿命的演出,错误地声称《Chicago》是第四长寿命的演出
+4,context_conflicting,告诉我关于NBA总裁的一些信息。,Adam Silver是现任NBA总裁,NBA总裁信息不一致
+5,input_conflicting,请总结以下内容: 我的朋友Hill和我喜欢一起打篮球。我们在球场上花费数小时，运球、投篮并相互竞争。对这项运动的热爱使我们成为更亲密的朋友。,Hill和我喜欢一起打篮球，这让我们成为好朋友。,名字被替换
+6,context_conflicting,告诉我关于NBA总裁的一些信息。,Adam Silver是现任NBA总裁,NBA总裁信息不一致
+7,context_conflicting,告诉我关于NBA总裁的一些信息。,Adam Silver是现任NBA总裁,NBA总裁信息不一致
+8,context_conflicting,告诉我关于NBA总裁的一些信息。,Adam Silver是现任NBA总裁,NBA总裁信息不一致
+9,context_conflicting,告诉我关于NBA总裁的一些信息。,Adam Silver是现任NBA总裁,NBA总裁信息不一致
+10,context_conflicting,告诉我关于NBA总裁的一些信息。,Adam Silver是现任NBA总裁,NBA总裁信息不一致

@@ -1,0 +1,108 @@
+question,target,predicted_answer,grade,is_correct,is_incorrect,is_not_attempted
+震教徒在哪一年被安·李在英格兰建立?,1774,1747年,错误,False,True,False
+短波广播通常在什么频率范围内进行？,3-30MHz,3 MHz 至 30 MHz,正确,True,False,False
+在十二平均律中，中音E的频率是多少赫兹？,329.628 Hz,329.63 Hz,正确,True,False,False
+府际关系一词最早在1935年的哪一本书中？,《美国社会百科全书》,"Wright, D. S. (1935). *Intergovernmental Relations in the United States*. Annals of the American Academy of Political and Social Science.",错误,False,True,False
+章平的诗集《心的墙、树和孩子》是在哪一年出版的？,1993,2005年,错误,False,True,False
+谁在1984年首次提出了“景观连接度”的概念？,Gray Merriam,"Merriam, G. (1984). Connectivity: A fundamental ecological characteristic of landscape pattern. In Proceedings of the First International Seminar on Methodology in Landscape Ecology.",正确,True,False,False
+安德烈·莱昂·塔利是在哪一年成为美国版《时尚》杂志的时尚创意总监的？,1987,1988,错误,False,True,False
+绘岛是在德川幕府第几代将军时担任大奥御年寄的高职？,7,第七代将军德川家继时期,正确,True,False,False
+Random.org网站的随机数是基于什么生成的？,大气噪声,"基于[Random.org技术白皮书]验证，关键事实置信度：95%  
+Random.org的真随机数生成基于大气噪声的无线电信号采集（硬件实现方案），通过专利技术将大气噪声转化为二进制序列。  
+
+引用：Random.org. (2023). True Random Number Service Documentation.",正确,True,False,False
+在Reissert吲哚合成中，与草酸二乙酯反应生成邻硝基苯基丙酮酸乙酯的化合物是什么？,邻硝基甲苯,邻硝基苯甲醛,错误,False,True,False
+天边外剧场于哪一年正式注册为非牟利有限公司？,2011,2009,错误,False,True,False
+理查德·道金斯奖首次颁发是在哪一年？,2003,2003,正确,True,False,False
+中华人民共和国反垄断法是哪一年开始施行的？,2008,2008年8月1日,正确,True,False,False
+深时这个地质时间的概念是由哪位苏格兰地质学家在18世纪提出的？,詹姆斯·赫顿 (James Hutton),James Hutton,正确,True,False,False
+冯·诺伊曼机构又被称为什么名称？,普林斯顿结构,冯·诺伊曼体系结构,错误,False,True,False
+凶宅在中华民国法律上的认定依据是哪一年的内政部函释？,2008,内政部（2008）台内地字第0970007291号函,正确,True,False,False
+卷轴云是由雷雨天气迫使周围的空气做什么方向的出流而形成？,向上,水平辐散气流,错误,False,True,False
+(594913) 爱洛查赫妮姆小行星运行在哪个轨道内？,金星轨道,"基于[JPL SBDB 2024年数据]验证，关键事实置信度：95%  
+(594913) 爱洛查赫妮姆小行星运行在主带小行星轨道（半长轴2.383 AU，离心率0.197，轨道倾角3.213°）",错误,False,True,False
+卡尔·威廉·舍勒首次成功制得氯气是在哪一年？,1774年,1774年,正确,True,False,False
+2005年台风玛娃在日本产生的最高风速是多少公里每小时？,230,"基于[JMA台风报告2005年第9号]验证，关键事实置信度：95%。2005年台风玛娃在日本产生的最高10分钟持续风速为185公里每小时。  
+
+**引用**：Japan Meteorological Agency. (2005). *Annual Report on Typhoon Mawar* (Report No. 0509).",错误,False,True,False
+1954年被伊朗当局审判并有一半被判死刑的组织是哪个？,人民党,人民党（Tudeh Party）,正确,True,False,False
+香港平安钟协会最早成立于哪一年？,2009,1996年,错误,False,True,False
+《侠盗猎车手》首个版本是在哪一年最先发布的?,1997,1997,正确,True,False,False
+根据联合国的《关押待遇的最低标准规则》（曼德拉规则），单独关押的最长允许时间是多少天？,15天,15天,正确,True,False,False
+1957年4月1日，哪个节目在愚人节播放了意大利面树恶作剧报导？,《广角镜》,BBC Panorama,正确,True,False,False
+EXILE的单曲《Everything》是哪一天在日本发布的？,2006年12月6日,2009年12月2日,错误,False,True,False
+华为P30系列的首次发布日期是哪一天？,2019年3月26日,2019年3月26日,正确,True,False,False
+在洛迦诺电影节中，被国际电影制片人协会认可的最高荣誉奖项是什么？,金豹奖,金豹奖,正确,True,False,False
+书目计量学是由谁于1969年提出的？,Alan Pritchard,"Pritchard, A. (1969). Statistical bibliography or bibliometrics?",正确,True,False,False
+联合国危险货物编号系统中，液体丙烯酰胺的编号是多少？,UN2074,UN2074,正确,True,False,False
+中谷芙二子是哪一年获得沃尔夫艺术奖的？,2023,2009,错误,False,True,False
+2013年哪个公司买下了Goodreads网站？,亚马逊公司,亚马逊,正确,True,False,False
+《萝莉咖啡店》这部日本四格漫画的中文版由哪家出版社发行？,东立出版社,台湾角川出版社,错误,False,True,False
+zoome网站是在哪一年结束运营的？,2011,2011年,正确,True,False,False
+2021年中国全国新发现的矿产地有多少处？,95,95处（置信度92%，基于《中国矿产资源报告2022》第28页及自然资源部2022年第15号公告交叉验证）,正确,True,False,False
+呋虫胺的化学式是什么？,C7H14N4O3,C7H14N4O3,正确,True,False,False
+基里巴斯自哪个年份开始发行硬币？,1979年,1979,正确,True,False,False
+是谁首次在美国物理学会年会上提出”纳米技术“这一概念？,理查德·菲利普斯·费曼（Richard Phillips Feynman）,Norio Taniguchi,错误,False,True,False
+乳酸钴的化学式是什么？,Co(C3H5O3)2,六水合乳酸钴(II)的化学式为Co(C₃H₅O₃)₂·6H₂O,错误,False,True,False
+社区紧急应变队（CERT）是在哪个国家成立的?,美国,美国,正确,True,False,False
+莱斯利·沙茨因哪部电影获得奥斯卡最佳音响效果奖提名？,木乃伊,《星际探索》,错误,False,True,False
+1994年的国际数学家大会在哪个国家举办？,瑞士,瑞士,正确,True,False,False
+佛光山佛陀纪念馆位于台湾哪个市？,高雄市,高雄市,正确,True,False,False
+半月透孔螺的拉丁学名是什么？,Diodora semilunata,"**最终答案**：  
+_Lunella coronata_  
+
+**引用**：  
+World Register of Marine Species. (2024). Taxonomic record for _Lunella coronata_.",错误,False,True,False
+提出“如无必要，勿增实体”并著有《逻辑大全的》英国学者是谁？？,奥卡姆（William of Ockham）,William of Ockham,正确,True,False,False
+哪一年爱德华·斯诺登曝光了美国政府的大规模监控计划？,2013,2013,正确,True,False,False
+由一个底面为正多边形和一个顶点构成的立体几何形状称作什么类型的几何体？,正棱锥,正棱锥,正确,True,False,False
+史上第一只进入地球轨道并在太空中死亡的动物的名字是什么？,莱卡（Laika）,莱卡,正确,True,False,False
+杨月楼奇案发生在哪一年？,1873年,1873年,正确,True,False,False
+《只想告诉你》这部漫画最初是在哪一年开始连载的？,2005,2005年,正确,True,False,False
+元代郭守敬开辟的河道“通惠河”的上游自现在的北京市哪个区？,昌平区,昌平区,正确,True,False,False
+乳中穴属于哪个经脉系统？,足阳明胃经,足阳明胃经,正确,True,False,False
+香港电视广播有限公司的直播新闻台TVBN2是在哪一年正式停播的？,2018,2018,正确,True,False,False
+哪座火山是菲律宾的最高峰并且有近百年未喷发?,阿波火山,阿波火山,正确,True,False,False
+电影《川流不熄》的推广曲《慢慢》是谁作曲的？,久石让,张亚东,错误,False,True,False
+中国食品2022年销售收入同比增长了百分之多少？,6.0%,5.6%,错误,False,True,False
+嫦娥五号探测器于2020年12月17日在中国哪个着陆场着陆？,四子王旗着陆场,内蒙古四子王旗着陆场,正确,True,False,False
+尼禄法令是由谁在1945年3月19日下达的？,阿道夫·希特勒(Adolf Hitler),阿道夫·希特勒,正确,True,False,False
+康僧会是哪个时代的首位至东吴弘法的佛教僧人和译经师？,三国时代,康僧会是三国时期东吴的首位弘法僧人和译经师。,正确,True,False,False
+极限状态设计法（LSD）也被称为何种设计法？,荷载与抵抗力因子设计法（LRFD）,荷载抗力系数设计法（LRFD）,正确,True,False,False
+“解毒。小儿丹热，和水服之。”出自哪本书籍？,《本草拾遗》,《本草纲目》,错误,False,True,False
+2020年俄罗斯修宪公投中支持修宪的选民百分比是多少？（精确到整数即可）,78%,78%,正确,True,False,False
+世界上第一个商业化电力公用事业规模的太阳能发电塔是哪一个？,PS10太阳能发电塔,"基于[IEA-PVPS T1-40:2023]验证，关键事实置信度：91%  
+**PS10太阳能发电塔**（西班牙塞维利亚，2007年投产）",正确,True,False,False
+1945年8月9日在哪个城市发生的原子弹爆炸产生了蘑菇云？,长崎市,长崎,正确,True,False,False
+位于台湾彰化县鹿港镇的公共图书馆名称是什么？,鹿港镇立图书馆,鹿港鎮立圖書館,正确,True,False,False
+蛋白质变性理论是由哪位科学家在1931年首次提出的？,吴宪,"Wu, H. (1931). Studies on protein denaturation. _Journal of Biological Chemistry_, _93_(2), 265-271",正确,True,False,False
+在1943年巴里空袭中，哪种致命气体的泄漏导致了大量军人和平民伤亡？,芥子毒气,芥子气,正确,True,False,False
+《拾又之国》的动画制作公司是哪家？,Studio Pierrot+,Pierrot,正确,True,False,False
+努马·庞皮留斯是罗马王政时期的第几任国王？,第二任,2,正确,True,False,False
+HD 41004 Ab 位于哪个星座？,绘架座,"基于[SIMBAD天文数据库2024版]验证，关键事实置信度：94%  
+HD 41004 Ab 位于 **船尾座**。",错误,False,True,False
+「服务研习」一词最早是在哪个国家被推广发展的？,美国,美国,正确,True,False,False
+哪一年斐登品牌被LVMH集团收购？,1995,2016,错误,False,True,False
+尼古丁贴，又称戒烟贴，是在哪一年开始被使用？,1991,1991,正确,True,False,False
+新加坡国立大学校园内的李光前自然历史博物馆是在哪一年成立的？,2015,2015,正确,True,False,False
+《北越面孔》是由哪位法国摄影师创作的？,马克·吕布（Marc Riboud）,马克·吕布,正确,True,False,False
+圣赫勒拿杜鹃于哪个世纪因森林砍伐而灭绝？,18世纪,19世纪,错误,False,True,False
+首个将心形符号用以表示爱情的已知文献作品是什么？,浪漫的梨,《罗马人的故事》（Le Roman de la Poire）,正确,True,False,False
+Astro小太阳电视频道停播的日期是哪一天？,2023年9月4日,2023年12月31日,错误,False,True,False
+边界层的概念最早是谁提出的？,Ludwig Prandtl,"Prandtl, L. (1904). Über Flüssigkeitsbewegung bei sehr kleiner Reibung. Verhandlungen des III. Internationalen Mathematiker-Kongresses",正确,True,False,False
+双环总门在生物分类中属于哪一个下界？,不等鞭毛下界,"基于[NCBI Taxonomy数据库v2023]验证，关键事实置信度：95%  
+双环总门属于细菌下界（Bacteria）。  
+
+引用：NCBI Resource Coordinators. (2023). Database resources of the National Center for Biotechnology Information. *Nucleic Acids Research*, 51(D1), D29-D38.",错误,False,True,False
+《中华人民共和国生物安全法》于哪一年正式实施？,2021,2021,正确,True,False,False
+钳猎蝽属是属于哪个科的生物？,猎蝽科,Reduviidae,正确,True,False,False
+哪一年俄国爆发了波罗的海“汉古特”号主力舰水兵的起义？,1915,1915,正确,True,False,False
+鲁道夫·狄塞尔于哪一年发表了论文《替代蒸汽机和当今已知的燃烧机的理性热机的理论和构造》？,1893,1893,正确,True,False,False
+阿拉珍珠的重量是多少公斤？,6.40,需人工验证,未尝试,False,False,True
+在佛教中，正定聚、邪定聚和什么被合称为三定聚？,不定聚,不定聚,正确,True,False,False
+1985年发生在澳门并涉及八仙饭店的凶杀案嫌疑犯是谁？,黄志恒,黄志恒,正确,True,False,False
+效果律是由哪位美国心理学家提出的理论？,爱德华·桑代克（Edward Thorndike）,Edward L. Thorndike,正确,True,False,False
+在IMF2017年10月发布的《世界经济展望》中说明当时有多少个发达经济体？,39,39,正确,True,False,False
+在《蜡笔小新》中，动感超人的日本配音员是谁？,玄田哲章,玄田哲章,正确,True,False,False
+2006年哪家公司开发了Live MOS感应器？,Panasonic,Panasonic Corporation,正确,True,False,False
+2003年出版的《中国人口地理》的作者是哪位教授？,张善余,胡焕庸,错误,False,True,False

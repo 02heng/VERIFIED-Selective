@@ -1,0 +1,6 @@
+﻿group,condition,runs,CO_pct,IN_pct,NA_pct,CGA_pct,F1_pct
+ablation,verified,3,40.67 ± 2.52,30.00 ± 3.61,29.33 ± 1.15,57.59 ± 4.41,47.67 ± 3.24
+ablation,verified_no_routing,3,32.67 ± 0.58,31.67 ± 1.15,35.67 ± 0.58,50.79 ± 1.35,39.76 ± 0.84
+ablation,verified_no_rag,3,38.33 ± 1.53,17.67 ± 2.52,44.00 ± 1.00,68.50 ± 3.95,49.15 ± 2.27
+ablation,verified_no_consistency,3,37.67 ± 1.15,34.67 ± 1.53,27.67 ± 0.58,52.08 ± 1.84,43.72 ± 1.42
+ablation,verified_no_threshold,3,50.67 ± 0.58,46.00 ± 1.00,3.33 ± 1.53,52.42 ± 0.33,51.52 ± 0.25

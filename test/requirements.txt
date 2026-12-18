@@ -1,0 +1,9 @@
+openai
+pandas
+numpy
+tqdm
+jinja2
+blobfile
+requests
+matplotlib
+scipy

@@ -1,0 +1,6 @@
+﻿group,condition,runs,CO_pct,IN_pct,NA_pct,CGA_pct,F1_pct
+selective_ablation,verified_selective,1,75.20,17.60,7.20,81.03,78.01
+selective_ablation,verified_selective_no_verification,1,73.90,24.70,1.40,74.95,74.42
+selective_ablation,verified_selective_no_domain_threshold,1,73.20,17.00,9.80,81.15,76.97
+selective_ablation,verified_selective_no_threshold,1,76.70,21.20,2.10,78.35,77.51
+selective_ablation,verified_selective_no_cot,1,70.20,22.20,7.60,75.97,72.97

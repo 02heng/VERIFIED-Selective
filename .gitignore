@@ -1,0 +1,41 @@
+# LaTeX build
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+# Local / collaboration clutter
+skills/
+备份/
+备份12/
+备份_main_20260916/
+备份——9/
+_docx_build_tmp/
+*.pyc
+__pycache__/
+.env
+.env.*
+
+# Raw per-run dumps (summaries live in results/)
+test/test_data_csv/
+test/**/__pycache__/
+test/Chinese-SimpleQA/
+
+# Large local PDFs not needed for reproduction
+edit.pdf
+orginal.pdf
+* (2).pdf
+main_zh.tex
+main_zh.aux
+main_zh.bbl
+main_zh.blg
+main_zh.log
+main_zh.out
+Bibliography1.bib
